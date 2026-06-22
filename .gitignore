@@ -1,0 +1,19 @@
+# Python 런타임 파일 및 가상환경 제외
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 로컬 오프라인 테스트용 데이터 및 모델 디렉토리 유출 방지
+my_local_models/
+data/output_images/*
+*.zip
+*.tar.gz
+
+# IDE 및 OS 시스템 파일 제외
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+demo2.py
